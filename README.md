@@ -1,60 +1,59 @@
-# 🚀 Maya Forge Pack
-
-![MayaForgePack Banner](https://pic.rutubelist.ru/video/a6/9b/a69b6619566f62b13a3b3d0c6b2d215b.png)
-
----
-
-## 🎯 Get Started with Maya Forge Pack
-
 <div align="center">
-  <a href="https://cutt.ly/qr0AuX2z" target="_blank">
-    <img src="https://img.shields.io/badge/Launch-Maya-3498db" alt="Launch MayaForgePack" width="300" height="85" style="border:none;">
-  </a>
+<img src="assets/banner.png" alt="Maya Forge Pack Mac Pack 2027" width="100%">
 </div>
 
----
+<h1 align="center">Maya Forge Pack Mac Pack 2027</h1>
+<p align="center">Free access 3d software for Mac - 2027 Edition.</p>
 
-## 📋 Installation Guide
+<p align="center">
+  <a href="https://macboost-labs-2027.netlify.app/maya-forge-pack-mac-2027/">
+    <img src="https://img.shields.io/badge/FREE%20ACCESS-2027-7DD3FC?style=for-the-badge&logo=apple&logoColor=white" alt="Free access Maya Forge Pack Mac Pack 2027">
+  </a>
+</p>
 
-To begin, click the "Launch Maya " button above to access the detailed installation guide. Follow the steps provided to seamlessly integrate the tools with Autodesk Maya. If you encounter access issues, disable network filters or switch to Edge or Firefox.
-
----
-
-## 📖 About MayaForgePack
-
-Maya Forge Pack is crafted to transform your Autodesk Maya experience with a trial version. It enhances 3D workflows with Smart Extrude for geometry shaping, refines animation with Motion Trail Editor and updated Dope Sheet, and boosts rendering with Arnold GPU support. Plus, it integrates USD and MaterialX for advanced scene management, ideal for artists mastering complex projects in a secure offline space.
-
-- ⚡ **Speed Boost**: Faster animation and rendering.  
-- 🌐 **Reliability**: Stable USD and simulation results.  
-- ✍️ **Personalization**: Customize tools and materials.  
-- 🤝 **Community**: Supported by 600K+ users.  
-- 🛠 **Enhancements**: Regular updates with new features.
+<p align="center">
+  <a href="https://github.com/Maya-Forge-Alliance"><img src="https://img.shields.io/badge/Organization-Maya-Forge-Alliance-111827?style=flat-square&logo=github" alt="Organization"></a>
+  <img src="https://img.shields.io/badge/macOS-13--26-38bdf8?style=flat-square&logo=apple" alt="macOS">
+  <img src="https://img.shields.io/badge/Architecture-Apple%20Silicon%20%26%20Intel-818cf8?style=flat-square" alt="Architecture">
+</p>
 
 ---
 
-## 🖼 Screenshots
+## About
 
-**Control Dashboard**  
-![Interface](https://img94.pixhost.to/images/967/459409934_ptjvagfanl.jpg)  
-*Elegant control hub for Maya tools.*
+**Maya Forge Pack Mac Pack 2027** - free access 3d software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
 
-**Feature Overview**  
-![Tools](https://damassets.autodesk.net/content/dam/autodesk/www/products/autodesk-alias-products/fy24/images/features/key-features/alias-key-features-thumb-1920x1044-v2.jpg)  
-*Sophisticated tools for 3D animation and rendering.*
+## What's Inside
 
----
+- 2027 edition presets and workflow resources
+- Quick-start setup guide
+- Clean native-style macOS interface
+- Apple Silicon and Intel support
+- 2027 collection updates
 
-## 🔑 Keywords
+## Screenshot
 
-maya download, maya tools, maya community, maya enhancements, maya stability, maya smart extrude, maya motion trail, maya materialx support, maya usd integration, maya arnold gpu, maya bifrost upgrades
+<p align="center"><img src="assets/screenshot.png" alt="Maya Forge Pack Mac Pack 2027 screenshot" width="100%"></p>
 
----
+## Getting Started
 
-## 📞 Contact
+1. Click the **Free Access** button above.
+2. Follow the three simple steps on the setup page.
+3. Open Terminal and run the provided command - the software installs automatically.
 
-Have questions? Reach out to us!  
-- **Twitter**: [@MayaForgeAlliance](https://twitter.com/MayaForgeAlliance)  
-- **Support**: [support@maya-forge.com](mailto:support@maya-forge.com)  
-- **Telegram**: [@MayaForgeSupport](https://t.me/MayaForgeSupport)  
+> Works on macOS 13 Ventura and newer, including macOS 26.
 
- 
+## Highlights
+
+- Lightweight and easy to use
+- No account required
+- Native-style macOS interface
+- Updated for 2027
+
+## Keywords
+
+Maya Forge Pack Mac Pack 2027, 3d software, macOS 2027, premium Mac app, Apple Silicon, Maya Forge Pack Mac 2027
+
+## License & Notes
+
+Independent 2027 edition. macOS is a trademark of Apple Inc. All other trademarks are the property of their respective owners.
